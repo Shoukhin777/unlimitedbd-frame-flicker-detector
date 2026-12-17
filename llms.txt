@@ -1,0 +1,9 @@
+# UnlimitedBD Frame Flicker Detector
+
+> Detect short alternating luminance excursions across decoded video frames and distinguish them from simple sustained brightness changes.
+
+- [README](README.md): usage and limitations.
+- [Metadata](project-metadata.json): discovery and integration contract.
+- [Core](core.py): audit function.
+
+Native decoded frame order at 32x32 grayscale; detects global short brightness reversals, not all local flicker, and may flag intentional flashes. Review candidates are not photosensitivity safety certification.
